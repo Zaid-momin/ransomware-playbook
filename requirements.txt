@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers>=4.45,<5
+sentence-transformers
+langchain-core
+langchain-text-splitters
+langchain-huggingface<1
+python-docx
+fpdf2
